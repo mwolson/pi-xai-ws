@@ -229,8 +229,8 @@ Keep these rules when changing it:
    provider-stream hooks see them, so they disqualify the replay on their own.
 3. `resetPartialForReplay` must clear every field `processResponsesStream`
    writes on the assistant message: `content`, `responseId`, `stopReason`,
-   `errorMessage`, `rawStopReason`, and `usage`. When a Pi upgrade adds a
-   field, reset it there too.
+   `errorMessage`, `rawStopReason`, `diagnostics`, and `usage`. When a Pi
+   upgrade adds a field, reset it there too.
 4. `onResponse` fires once per stream. Provider-stream hooks fire for both
    attempts.
 5. The request payload is shared by both attempts, so nothing may mutate it in

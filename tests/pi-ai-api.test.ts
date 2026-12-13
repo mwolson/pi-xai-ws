@@ -111,6 +111,7 @@ describe("pi-ai API compatibility loader", () => {
         // means raising MINIMUM_PI_VERSION and the README with it.
         const minimumHostExports = [
             "ToolCallArgumentsStream",
+            "appendAssistantMessageDiagnostic",
             "calculateCost",
             "clampThinkingLevel",
             "getSystemMessageText",

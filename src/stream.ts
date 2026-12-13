@@ -59,6 +59,7 @@ function resetPartialForReplay(output: AssistantMessage): void {
     output.stopReason = "pending";
     output.errorMessage = undefined;
     (output as { rawStopReason?: unknown }).rawStopReason = undefined;
+    output.diagnostics = undefined;
     output.usage = freshUsage();
 }
 
